@@ -53,7 +53,3 @@ src/
 ## Status
 
 Frontend only. Checkout, accounts and newsletter signup are not connected yet. Product names, prices, reviews and contact details are placeholders.
-
-## Built with Lovable
-
-This project is developed in [Lovable](https://lovable.dev) and kept in two-way sync with this repository.
