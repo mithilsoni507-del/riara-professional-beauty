@@ -1,29 +1,59 @@
-# Welcome to your Lovable project
+# Riara Professional — Storefront
 
-This project was built with [Lovable](https://lovable.dev).
+A premium, mobile-first e-commerce storefront for **Riara Professional**, a brand of professional hair and skin care products.
 
-## Build with Lovable
+## Features
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+- Announcement bar and sticky header with search, account, bag and mobile menu
+- Home page: hero, categories, bestsellers, brand story, benefits, testimonials, newsletter, FAQ
+- Shop page with search, category filters and sorting by price or rating, plus an empty state
+- Slide-out shopping bag with quantity controls, subtotal and free-shipping progress, saved across reloads
+- Scroll reveal animations and hover effects that respect the visitor's reduced-motion setting
+- Accessible, responsive layout from small phones to large desktops
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+## Tech stack
 
-## Development
+- [TanStack Start](https://tanstack.com/start) (React, file-based routing)
+- TypeScript
+- Tailwind CSS
+- Vitest for tests
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Getting started
+
+Requires Node.js 18+ (or Bun).
 
 ```sh
 git clone <this-repository-url>
-cd <repository-name>
-npm i
+cd riara-professional-store
+npm install
 npm run dev
 ```
 
-## Built with
+The app runs at http://localhost:8080.
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+## Scripts
+
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Build for production |
+| `npx vitest run` | Run the test suite |
+
+## Project structure
+
+```text
+src/
+  assets/            Product and page images
+  components/store/  Header, footer, cart drawer, product card and more
+  lib/               Product catalogue, cart state and utilities
+  routes/            Pages (index = home, shop = catalogue)
+  test/              Unit and routing tests
+```
+
+## Status
+
+Frontend only. Checkout, accounts and newsletter signup are not connected yet. Product names, prices, reviews and contact details are placeholders.
+
+## Built with Lovable
+
+This project is developed in [Lovable](https://lovable.dev) and kept in two-way sync with this repository.
