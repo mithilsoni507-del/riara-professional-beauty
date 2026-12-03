@@ -29,7 +29,10 @@ export function ProductCard({ product }: { product: Product }) {
           <section role="dialog" aria-modal="true" aria-labelledby={`details-${product.id}`} className="relative max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-sm bg-background p-5 shadow-2xl sm:p-8">
             <button type="button" onClick={() => setDetailsOpen(false)} aria-label="Close product details" className="absolute right-4 top-4 rounded-full p-2 hover:bg-secondary"><X className="size-5" /></button>
             <div className="grid gap-6 sm:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)]">
-              <img src={product.image} alt={product.name} className="aspect-[4/5] w-full rounded-sm bg-secondary object-cover" />
+              <div className="space-y-4">
+                <img src={product.image} alt={product.name} className="aspect-[4/5] w-full rounded-sm bg-secondary object-cover" />
+                <img src={product.infoGraphic} alt={`${product.name} product information and benefits`} className="w-full rounded-sm object-contain" loading="lazy" />
+              </div>
               <div className="space-y-4 pt-2">
                 <p className="eyebrow">{product.category} · {product.size}</p>
                 <h2 id={`details-${product.id}`} className="font-display text-3xl">{product.name}</h2>
