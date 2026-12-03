@@ -1,6 +1,9 @@
-import serum from "@/assets/p-serum.jpg";
-import shampoo from "@/assets/p-shampoo.jpg";
-import mask from "@/assets/p-mask.jpg";
+import serum from "@/assets/Hairserum.jpg";
+import serumGraphic from "@/assets/hairserum-graphic.jpg";
+import shampoo from "@/assets/Shampoo.jpg";
+import shampooGraphic from "@/assets/Shampoo-graphic.jpg";
+import mask from "@/assets/Hairmask.jpg";
+import maskGraphic from "@/assets/hairmask-graphic.jpg";
 
 export type Category = "Haircare" | "Treatments";
 export const CATEGORIES: Category[] = ["Haircare", "Treatments"];
@@ -14,6 +17,7 @@ export interface Product {
   rating: number;
   reviews: number;
   image: string;
+  infoGraphic: string;
   size: string;
   badge?: string;
   bestseller?: boolean;
@@ -36,6 +40,7 @@ export const PRODUCTS: Product[] = [
     rating: 0,
     reviews: 0,
     image: shampoo,
+    infoGraphic: shampooGraphic,
     size: "250 ml",
     bestseller: true,
     description: "A gentle, nourishing, and cleansing formula specially designed to restore, protect, and strengthen hair while reviving natural shine.",
@@ -62,6 +67,7 @@ export const PRODUCTS: Product[] = [
     rating: 0,
     reviews: 0,
     image: serum,
+    infoGraphic: serumGraphic,
     size: "50 ml",
     bestseller: true,
     description: "A lightweight leave-in hair serum specially formulated to help smooth, nourish, and protect the hair while enhancing its natural-looking shine.",
@@ -88,6 +94,7 @@ export const PRODUCTS: Product[] = [
     rating: 0,
     reviews: 0,
     image: mask,
+    infoGraphic: maskGraphic,
     size: "250 ml",
     bestseller: true,
     description: "A deeply nourishing & restorative mask with Keratin & Shea Butter that prevents damage and locks in natural shine.",
